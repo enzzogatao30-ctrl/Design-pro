@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@import "@fontsource-variable/manrope";
+@theme { --color-muted:#9d9ba3; --color-line:#2a2a30; --color-accent:#7b5cff; }
+@import "./design.css";
